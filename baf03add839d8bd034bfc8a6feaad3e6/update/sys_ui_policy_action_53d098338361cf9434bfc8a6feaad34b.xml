@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>supervisor_workstations</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:37:35</sys_created_on>
+        <sys_id>53d098338361cf9434bfc8a6feaad34b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>supervisor_workstations</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_ui_policy_action_53d098338361cf9434bfc8a6feaad34b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:37:35</sys_updated_on>
+        <table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table>
+        <ui_policy display_value="Show Additions section when Type=Addition or Update">029a33dd8319cbd034bfc8a6feaad318</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=53d098338361cf9434bfc8a6feaad34b"/>
+</record_update>

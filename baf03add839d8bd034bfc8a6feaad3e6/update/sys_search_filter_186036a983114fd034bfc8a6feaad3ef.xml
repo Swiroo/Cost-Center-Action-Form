@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="LOB Allocation">8c6036a983114fd034bfc8a6feaad3bf</ais_search_source>
+        <label>LOB Allocation</label>
+        <name>LOB Allocation</name>
+        <order>300</order>
+        <search_context_config display_value="Cost Center Management Workspace AI Search Configuration">e5507e698d114fd0d54471a7baeb47ae</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:12:16</sys_created_on>
+        <sys_id>186036a983114fd034bfc8a6feaad3ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>LOB Allocation</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_search_filter_186036a983114fd034bfc8a6feaad3ef</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:12:16</sys_updated_on>
+    </sys_search_filter>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_1070075_cost_c_0.cc_user" name="x_1070075_cost_c_0.cc_user">1d84cc258399cbd034bfc8a6feaad34d</contains>
+        <role display_value="x_1070075_cost_c_0.cc_approver" name="x_1070075_cost_c_0.cc_approver">bda440658399cbd034bfc8a6feaad37c</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 08:42:55</sys_created_on>
+        <sys_id>5ec408658399cbd034bfc8a6feaad3ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1070075_cost_c_0.cc_user.x_1070075_cost_c_0.cc_approver</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_user_role_contains_5ec408658399cbd034bfc8a6feaad3ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 08:42:55</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

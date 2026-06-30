@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>Transfer Expense Table</name>
+        <retention_policy/>
+        <source>x_1070075_cost_c_0_cc_mgmt_transfer_expense</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:12:17</sys_created_on>
+        <sys_id>986076a983114fd034bfc8a6feaad34a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Transfer Expense Table</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>ais_datasource_986076a983114fd034bfc8a6feaad34a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:12:17</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

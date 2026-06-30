@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>coc_percent_of_time</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 03:32:21</sys_created_on>
+        <sys_id>8ecdfad98311cbd034bfc8a6feaad384</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>coc_percent_of_time</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_ui_policy_action_8ecdfad98311cbd034bfc8a6feaad384</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 08:02:49</sys_updated_on>
+        <table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table>
+        <ui_policy display_value="Cost of Care Designation - COC Percent of Time Visible">46cdfad98311cbd034bfc8a6feaad358</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=8ecdfad98311cbd034bfc8a6feaad384"/>
+</record_update>

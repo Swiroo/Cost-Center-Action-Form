@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function() {
+    var c = this;
+
+    c.basisOptions = c.data.basisOptions || [];
+    c.allocationBasis = null;
+
+    c.search = '';
+    c.allLOBs = [];
+    c.filteredLOBs = [];
+    c.saved = false;
+    c.basisSaved = false;
+
+    c.$onInit = function() {
+        if (c.data.basisOfAllocation) {
+            var existingBasis = c.basisOptions.find(function(b) {
+                return b.label === c.data.basisOfAllocation ||
+                    b.name === c.data.basisOfAllocation ||
+                    b.sys_id === c.data.basisOfAllocation;
+            });
+
+            c.allocationBasis = existingBasis || c.basisOptions[0] || null;
+        } else {
+            c.allocationBasis = c.basisOptions[0] || null;
+        }
+
+        c.allLOBs = (c.data.lobs || []).map(function(l) {
+            return {
+                sys_id: l.sys_id,
+                name: l.name,
+                code: l.code || '',
+                selected: false,
+                pct: null
+            };
+        });
+
+        c.allLOBs.sort(function(a, b) {
+            var codeA = parseInt(a.code, 10);
+            var codeB = parseInt(b.code, 10);
+
+            if (isNaN(codeA)) {
+                codeA = 999999;
+            }
+
+            if (isNaN(codeB)) {
+                codeB = 999999;
+            }
+
+            return codeA - codeB;
+        });
+
+        if (c.data.existing && c.data.existing.length) {
+            c.data.existing.forEach(function(ex) {
+                var match = c.allLOBs.find(function(l) {
+                    return l.sys_id === ex.lob;
+                });
+
+                if (match) {
+                    match.selected = ex.selected;
+                    match.pct = parseFloat(ex.percentage) || null;
+                }
+            });
+        }
+
+        c.filterRows();
+    };
+
+    c.getBasisLabel = function() {
+        if (!c.allocationBasis) {
+            return '';
+        }
+
+        return c.allocationBasis.label || c.allocationBasis.name || '';
+    };
+
+    c.usesCheckbox = function() {
+        if (!c.allocationBasis) {
+            return false;
+        }
+
+        return c.allocationBasis.checkbox === true;
+    };
+
+    c.usesFreeForm = function() {
+        if (!c.allocationBasis) {
+            return false;
+        }
+
+        return c.allocationBasis.free_form === true;
+    };
+
+    c.usesDirectEntry = function() {
+        return c.usesFreeForm();
+    };
+
+    c.hasFreeFormValue = function(l) {
+        return parseFloat(l.pct) > 0;
+    };
+
+    c.hasAnyFreeFormValue = function() {
+        return c.allLOBs.some(function(l) {
+            return c.hasFreeFormValue(l);
+        });
+    };
+
+    c.isRowSelected = function(l) {
+        return l.selected || c.hasFreeFormValue(l);
+    };
+
+    c.onBasisChange = function() {
+        c.saved = false;
+        c.basisSaved = false;
+
+        c.allLOBs.forEach(function(l) {
+            l.selected = false;
+            l.pct = null;
+        });
+
+        c.filterRows();
+    };
+
+    c.filterRows = function() {
+        var q = (c.search || '').toLowerCase();
+
+        c.filteredLOBs = c.allLOBs.filter(function(l) {
+            return !q ||
+                (l.code && l.code.toLowerCase().includes(q)) ||
+                (l.name && l.name.toLowerCase().includes(q));
+        });
+    };
+
+    c.onCheck = function(l) {
+        c.saved = false;
+
+        if (l.selected) {
+            l.pct = null;
+        }
+    };
+
+    c.onPctChange = function(l) {
+        c.saved = false;
+
+        if (c.hasFreeFormValue(l)) {
+            l.selected = false;
+        }
+    };
+
+    c.selectedCount = function() {
+        return c.allLOBs.filter(function(l) {
+            return c.isRowSelected(l);
+        }).length;
+    };
+
+    c.totalPct = function() {
+        if (!c.usesFreeForm()) {
+            return '0.00';
+        }
+
+        var total = c.allLOBs.reduce(function(sum, l) {
+            return sum + (parseFloat(l.pct) || 0);
+        }, 0);
+
+        return (Math.round(total * 100) / 100).toFixed(2);
+    };
+
+    c.isValid = function() {
+        if (!c.allocationBasis) {
+            return false;
+        }
+
+        if (c.usesCheckbox() && !c.usesFreeForm()) {
+            return c.selectedCount() > 0;
+        }
+
+        if (!c.usesCheckbox() && c.usesFreeForm()) {
+            return c.selectedCount() > 0 &&
+                Math.abs(parseFloat(c.totalPct()) - 100) < 0.01;
+        }
+
+        if (c.usesCheckbox() && c.usesFreeForm()) {
+            if (c.selectedCount() === 0) {
+                return false;
+            }
+
+            if (!c.hasAnyFreeFormValue()) {
+                return true;
+            }
+
+            return Math.abs(parseFloat(c.totalPct()) - 100) < 0.01;
+        }
+
+        return false;
+    };
+
+    c.progressWidth = function() {
+        if (!c.usesFreeForm() || !c.hasAnyFreeFormValue()) {
+            return c.selectedCount() > 0 ? '100%' : '0%';
+        }
+
+        return Math.min(parseFloat(c.totalPct()), 100) + '%';
+    };
+
+    c.progressColor = function() {
+        if (!c.usesFreeForm() || !c.hasAnyFreeFormValue()) {
+            return c.selectedCount() > 0 ? '#639922' : '#BA7517';
+        }
+
+        var total = parseFloat(c.totalPct());
+
+        if (total > 100.01) {
+            return '#E24B4A';
+        }
+
+        if (Math.abs(total - 100) < 0.01 && c.selectedCount() > 0) {
+            return '#639922';
+        }
+
+        return '#BA7517';
+    };
+
+    c.totalClass = function() {
+        if (!c.usesFreeForm() || !c.hasAnyFreeFormValue()) {
+            return c.selectedCount() > 0 ? 'tot-ok' : '';
+        }
+
+        var total = parseFloat(c.totalPct());
+
+        if (total > 100.01) {
+            return 'tot-err';
+        }
+
+        if (Math.abs(total - 100) < 0.01 && c.selectedCount() > 0) {
+            return 'tot-ok';
+        }
+
+        return total > 0 ? 'tot-warn' : '';
+    };
+
+    c.chipClass = function() {
+        if (!c.isValid() && c.selectedCount() > 0) {
+            return 'chip-warn';
+        }
+
+        if (c.isValid()) {
+            return 'chip-ok';
+        }
+
+        return 'chip-idle';
+    };
+
+    c.clearAll = function() {
+        c.allLOBs.forEach(function(l) {
+            l.selected = false;
+            l.pct = null;
+        });
+
+        c.saved = false;
+    };
+
+    c.saveAllocation = function() {
+        if (!c.isValid()) {
+            return;
+        }
+
+        var rows = c.allLOBs
+            .filter(function(l) {
+                return c.isRowSelected(l);
+            })
+            .map(function(l) {
+                return {
+                    lob: l.sys_id,
+                    percentage: c.hasFreeFormValue(l) ? parseFloat(l.pct) : '',
+                    selected: true,
+                    amount: ''
+                };
+            });
+
+        c.server.get({
+            action: 'saveRows',
+            rows: rows,
+            itemId: c.data.itemId,
+            basis: c.getBasisLabel(),
+            basisSysId: c.allocationBasis ? c.allocationBasis.sys_id : ''
+        }).then(function() {
+            c.saved = true;
+            c.basisSaved = true;
+        });
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.cc-grid {&#13;
+  display: grid !important;&#13;
+  grid-template-columns: 1fr 1fr !important;&#13;
+  gap: 1px;&#13;
+  background: #e0e0e0;&#13;
+  border: 1px solid #e0e0e0;&#13;
+  border-radius: 8px;&#13;
+  overflow: hidden;&#13;
+}&#13;
+&#13;
+.cc-row {&#13;
+  display: flex !important;&#13;
+  flex-direction: row;&#13;
+  align-items: center;&#13;
+  gap: 8px;&#13;
+  padding: 8px 10px;&#13;
+  background: #ffffff;&#13;
+  min-width: 0;&#13;
+}&#13;
+&#13;
+.cc-row.selected {&#13;
+  background: #e8f4fd;&#13;
+}&#13;
+&#13;
+.cc-row input[type="number"],&#13;
+.cc-row input[type="checkbox"] {&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.cc-name {&#13;
+  flex: 1;&#13;
+  font-size: 13px;&#13;
+  white-space: nowrap;&#13;
+  overflow: hidden;&#13;
+  text-overflow: ellipsis;&#13;
+  min-width: 0;&#13;
+}&#13;
+&#13;
+.cc-code {&#13;
+  font-size: 11px;&#13;
+  font-family: monospace;&#13;
+  color: #666;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.dept-badge {&#13;
+  font-size: 10px;&#13;
+  padding: 1px 5px;&#13;
+  border-radius: 3px;&#13;
+  background: #f0f0f0;&#13;
+  color: #666;&#13;
+  white-space: nowrap;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.pct-input {&#13;
+  width: 62px;&#13;
+  font-size: 12px;&#13;
+  padding: 3px 6px;&#13;
+  text-align: right;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.auto-pct {&#13;
+  font-size: 13px;&#13;
+  color: #1a6dac;&#13;
+  font-weight: 500;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.basis-select {&#13;
+  height: 28px;&#13;
+  min-width: 190px;&#13;
+  padding: 3px 8px;&#13;
+  border: 1px solid #b8b8b8;&#13;
+  border-radius: 4px;&#13;
+  background: #ffffff;&#13;
+  font-size: 13px;&#13;
+}&#13;
+&#13;
+.basis-row {&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  gap: 8px;&#13;
+  margin-bottom: 8px;&#13;
+}&#13;
+&#13;
+.field-label {&#13;
+  font-weight: 500;&#13;
+  font-size: 13px;&#13;
+}&#13;
+&#13;
+.alloc-title-row {&#13;
+  margin-bottom: 8px;&#13;
+}&#13;
+&#13;
+.alloc-title {&#13;
+  font-size: 14px;&#13;
+  font-weight: 600;&#13;
+}&#13;
+&#13;
+.alloc-card {&#13;
+  padding-top: 6px;&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>cost-center-allocation_1</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Copy of Cost Center Allocation_1</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+
+    var TBL_BASIS = 'x_1070075_cost_c_0_basis_of_allocation';
+    var TBL_LOB = 'x_1070075_cost_c_0_cc_mgmt_lob';
+    var TBL_ALLOCATION = 'x_1070075_cost_c_0_cc_mgmt_lob_allocation';
+
+    var FLD_BASIS = 'basis_of_allocation';
+    var FLD_PARENT = 'cost_center_action';
+    var FLD_LOB = 'lob';
+    var FLD_PERCENT = 'percentage';
+    var FLD_SELECTED = 'selected';
+    var FLD_AMOUNT = 'amount';
+
+    data.itemId = $sp.getParameter('sys_id') || '';
+
+    var TBL_PARENT = getParentTableName();
+
+    if (input && input.action === 'updateBasis') {
+        updateBasisOnParent(input.itemId, input.basis, input.basisSysId);
+        data.basisUpdated = true;
+        return;
+    }
+
+    if (input && input.action === 'saveRows') {
+        updateBasisOnParent(input.itemId, input.basis, input.basisSysId);
+        saveAllocations(input.rows, input.itemId);
+        data.saved = true;
+        return;
+    }
+
+    data.basisOfAllocation = '';
+
+    if (data.itemId && TBL_PARENT) {
+        var parentLoad = new GlideRecord(TBL_PARENT);
+
+        if (parentLoad.get(data.itemId)) {
+            data.basisOfAllocation = parentLoad.getDisplayValue(FLD_BASIS) || '';
+        }
+    }
+
+    data.basisOptions = [];
+
+    var basisGR = new GlideRecord(TBL_BASIS);
+
+    if (basisGR.isValidField('active')) {
+        basisGR.addQuery('active', true);
+    }
+
+    if (basisGR.isValidField('order')) {
+        basisGR.orderBy('order');
+    } else if (basisGR.isValidField('name')) {
+        basisGR.orderBy('name');
+    }
+
+    basisGR.query();
+
+    while (basisGR.next()) {
+        data.basisOptions.push({
+            sys_id: basisGR.getUniqueValue(),
+            label: basisGR.getDisplayValue(),
+            name: basisGR.isValidField('name') ? basisGR.getValue('name') : basisGR.getDisplayValue(),
+            checkbox: basisGR.isValidField('checkbox') ? basisGR.getValue('checkbox') == '1' : true,
+            free_form: basisGR.isValidField('free_form') ? basisGR.getValue('free_form') == '1' : false
+        });
+    }
+
+    data.lobs = [];
+
+    var lob = new GlideRecord(TBL_LOB);
+    lob.addActiveQuery();
+    lob.orderBy('code');
+    lob.query();
+
+    while (lob.next()) {
+        data.lobs.push({
+            sys_id: lob.getUniqueValue(),
+            name: lob.getDisplayValue('name'),
+            code: lob.getDisplayValue('code')
+        });
+    }
+
+    data.existing = [];
+
+    if (data.itemId) {
+        var ex = new GlideRecord(TBL_ALLOCATION);
+        ex.addQuery(FLD_PARENT, data.itemId);
+        ex.query();
+
+        while (ex.next()) {
+            data.existing.push({
+                lob: ex.getValue(FLD_LOB),
+                percentage: ex.getValue(FLD_PERCENT),
+                selected: ex.getValue(FLD_SELECTED) == '1',
+                amount: ex.getValue(FLD_AMOUNT)
+            });
+        }
+    }
+
+    function getParentTableName() {
+        var dict = new GlideRecord('sys_dictionary');
+        dict.addQuery('name', TBL_ALLOCATION);
+        dict.addQuery('element', FLD_PARENT);
+        dict.query();
+
+        if (dict.next()) {
+            return dict.getValue('reference');
+        }
+
+        return '';
+    }
+
+    function updateBasisOnParent(itemId, basis, basisSysId) {
+        if (!itemId || !TBL_PARENT) {
+            return;
+        }
+
+        var parent = new GlideRecord(TBL_PARENT);
+
+        if (!parent.get(itemId)) {
+            return;
+        }
+
+        var dict = new GlideRecord('sys_dictionary');
+        dict.addQuery('name', TBL_PARENT);
+        dict.addQuery('element', FLD_BASIS);
+        dict.query();
+
+        if (dict.next() && dict.getValue('reference') === TBL_BASIS && basisSysId) {
+            parent.setValue(FLD_BASIS, basisSysId);
+            parent.update();
+            return;
+        }
+
+        var choiceValue = basis;
+
+        var choice = new GlideRecord('sys_choice');
+        choice.addQuery('name', TBL_PARENT);
+        choice.addQuery('element', FLD_BASIS);
+        choice.addQuery('label', basis);
+        choice.query();
+
+        if (choice.next()) {
+            choiceValue = choice.getValue('value');
+        }
+
+        parent.setValue(FLD_BASIS, choiceValue);
+        parent.update();
+    }
+
+    function saveAllocations(rows, itemId) {
+        if (!itemId) {
+            return;
+        }
+
+        var del = new GlideRecord(TBL_ALLOCATION);
+        del.addQuery(FLD_PARENT, itemId);
+        del.deleteMultiple();
+
+        rows.forEach(function(row) {
+            var nr = new GlideRecord(TBL_ALLOCATION);
+            nr.initialize();
+
+            nr.setValue(FLD_PARENT, itemId);
+            nr.setValue(FLD_LOB, row.lob);
+            nr.setValue(FLD_SELECTED, row.selected ? true : false);
+            nr.setValue(FLD_AMOUNT, row.amount || '');
+
+            if (row.percentage !== '' && row.percentage !== null && row.percentage !== undefined) {
+                nr.setValue(FLD_PERCENT, row.percentage);
+            } else {
+                nr.setValue(FLD_PERCENT, '');
+            }
+
+            nr.insert();
+        });
+    }
+
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-06 02:38:33</sys_created_on>
+        <sys_id>ab0b3fe983994fd034bfc8a6feaad3cd</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Copy of Cost Center Allocation_1</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sp_widget_ab0b3fe983994fd034bfc8a6feaad3cd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-30 03:07:41</sys_updated_on>
+        <template><![CDATA[<div class="allocation-widget">
+  <div class="basis-row">
+    <span class="field-label">Basis of allocation</span>
+
+    <select class="basis-select"
+            ng-model="c.allocationBasis"
+            ng-options="basis as basis.label for basis in c.basisOptions track by basis.sys_id"
+            ng-change="c.onBasisChange()">
+    </select>
+  </div>
+
+  <div class="alloc-card">
+    <div class="alloc-title-row">
+      <span class="alloc-title">LOB allocation</span>
+    </div>
+
+    <div class="toolbar">
+      <input type="text"
+             ng-model="c.search"
+             ng-change="c.filterRows()"
+             placeholder="Search name or code…" />
+    </div>
+
+    <div class="cc-grid">
+      <div class="cc-row"
+           ng-repeat="l in c.filteredLOBs"
+           ng-class="{selected: c.isRowSelected(l)}">
+
+        <input ng-if="c.usesCheckbox()"
+               type="checkbox"
+               ng-model="l.selected"
+               ng-disabled="c.hasFreeFormValue(l)"
+               ng-change="c.onCheck(l)" />
+
+        <input ng-if="c.usesFreeForm()"
+               type="number"
+               min="0"
+               max="100"
+               step="0.1"
+               class="pct-input"
+               ng-model="l.pct"
+               ng-readonly="l.selected"
+               ng-change="c.onPctChange(l)" />
+
+        <span class="cc-code">{{l.code}}</span>
+        <span class="cc-name" title="{{l.name}}">{{l.name}}</span>
+
+      </div>
+    </div>
+
+    <div class="summary-bar">
+      <div>
+        <span ng-if="c.usesCheckbox() && !c.usesFreeForm()">
+          {{c.selectedCount()}} LOBs selected
+        </span>
+
+        <span ng-if="!c.usesCheckbox() && c.usesFreeForm()">
+          {{c.selectedCount()}} LOBs with allocation
+        </span>
+
+        <span ng-if="c.usesCheckbox() && c.usesFreeForm()">
+          {{c.selectedCount()}} LOBs selected / allocated
+        </span>
+
+        <div class="progress-track">
+          <div class="progress-fill"
+               ng-style="{width: c.progressWidth(), background: c.progressColor()}">
+          </div>
+        </div>
+      </div>
+
+      <span class="total-num" ng-class="c.totalClass()">
+        <span ng-if="c.hasAnyFreeFormValue()">{{c.totalPct()}}%</span>
+      </span>
+    </div>
+
+    <div class="action-row">
+      <button class="clear-btn" ng-click="c.clearAll()">Clear all</button>
+
+      <button class="submit-btn"
+              ng-disabled="!c.isValid()"
+              ng-click="c.saveAllocation()">
+        Save allocation
+      </button>
+
+      <span ng-if="c.saved" class="saved-msg">✅ Saved</span>
+    </div>
+  </div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

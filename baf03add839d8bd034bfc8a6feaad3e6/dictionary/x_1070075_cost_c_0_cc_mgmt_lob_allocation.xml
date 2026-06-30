@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="17524f558351cbd034bfc8a6feaad31b" label="LOB Allocation" max_length="40" name="x_1070075_cost_c_0_cc_mgmt_lob_allocation" text_index="true" type="collection">
+        <element label="Selected" max_length="255" name="selected" type="boolean"/>
+        <element label="Cost Center Action" mandatory="true" max_length="32" name="cost_center_action" reference="x_1070075_cost_c_0_cc_mgmt_cost_center_action" reference_cascade_rule="cascade" type="reference"/>
+        <element display="true" label="LOB" mandatory="true" max_length="32" name="lob" reference="x_1070075_cost_c_0_cc_mgmt_lob" type="reference"/>
+        <element label="Amount" max_length="40" name="amount" type="string"/>
+        <element label="Percentage" max_length="38" name="percentage" type="decimal"/>
+        <index name="index">
+            <element name="cost_center_action"/>
+        </index>
+        <index name="index2">
+            <element name="lob"/>
+        </index>
+    </element>
+</database>

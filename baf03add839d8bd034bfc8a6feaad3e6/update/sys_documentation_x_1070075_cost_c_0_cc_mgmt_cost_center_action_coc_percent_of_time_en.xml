@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="coc_percent_of_time" label="COC Percent of Time" language="en" table="x_1070075_cost_c_0_cc_mgmt_cost_center_action">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>coc_percent_of_time</element>
+            <help/>
+            <hint/>
+            <label>COC Percent of Time</label>
+            <language>en</language>
+            <name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 03:30:45</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>COC Percent of Time</sys_name>
+            <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+            <sys_update_name>sys_documentation_x_1070075_cost_c_0_cc_mgmt_cost_center_action_coc_percent_of_time_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 03:30:45</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

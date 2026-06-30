@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description>ACL fast track</description>
+        <name>ACL</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[(function setupSecurity() {
+    var SCOPE = gs.getCurrentScopeName(); // x_1070075_cost_c_0_cc_mgmt
+    var PARENT = 'x_1070075_cost_c_0_cc_mgmt_cost_center_action';
+    var LOB = 'x_1070075_cost_c_0_cc_mgmt_lob';
+    var ALLOC = 'x_1070075_cost_c_0_cc_mgmt_lob_allocation';
+    var HIER = 'x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy';
+    var TRANS = 'x_1070075_cost_c_0_cc_mgmt_transfer_expense';
+
+    // === Helper: create role ===
+    function createRole(name, desc, containsRole) {
+        var gr = new GlideRecord('sys_user_role');
+        gr.addQuery('name', SCOPE + '.' + name);
+        gr.query();
+        if (gr.next()) {
+            gs.info('Role exists: ' + name);
+            return gr.getUniqueValue();
+        }
+
+        var r = new GlideRecord('sys_user_role');
+        r.initialize();
+        r.name = name; // scope auto-prefixes for in-scope
+        r.description = desc;
+        r.sys_scope = SCOPE;
+        var id = r.insert();
+        gs.info('Created role: ' + name);
+
+        if (containsRole) {
+            var contains = new GlideRecord('sys_user_role');
+            contains.addQuery('name', SCOPE + '.' + containsRole);
+            contains.query();
+            if (contains.next()) {
+                var link = new GlideRecord('sys_user_role_contains');
+                link.initialize();
+                link.role = id;
+                link.contains = contains.getUniqueValue();
+                link.insert();
+            }
+        }
+        return id;
+    }
+
+    // === Helper: create ACL ===
+    function createACL(type, operation, name, role, condition, script) {
+        var gr = new GlideRecord('sys_security_acl');
+        gr.addQuery('type', type);
+        gr.addQuery('operation', operation);
+        gr.addQuery('name', name);
+        gr.query();
+        if (gr.next()) {
+            gs.info('ACL exists: ' + name + ' / ' + operation);
+            return;
+        }
+
+        var a = new GlideRecord('sys_security_acl');
+        a.initialize();
+        a.type = type;
+        a.operation = operation;
+        a.name = name;
+        a.active = true;
+        a.admin_overrides = true;
+        if (condition) a.condition = condition;
+        if (script) a.script = script;
+        var aclId = a.insert();
+
+        if (role) {
+            var roleGr = new GlideRecord('sys_user_role');
+            roleGr.addQuery('name', SCOPE + '.' + role);
+            roleGr.query();
+            if (roleGr.next()) {
+                var roleLink = new GlideRecord('sys_security_acl_role');
+                roleLink.initialize();
+                roleLink.sys_security_acl = aclId;
+                roleLink.sys_user_role = roleGr.getUniqueValue();
+                roleLink.insert();
+            }
+        }
+        gs.info('Created ACL: ' + name + ' / ' + operation);
+    }
+
+    // === Create Roles ===
+    createRole('cc_user', 'CC Management end user');
+    createRole('cc_approver', 'CC Management approver', 'cc_user');
+    createRole('cc_finance', 'CC Management Finance team', 'cc_approver');
+
+    // === Parent Table ACLs ===
+    createACL('record', 'create', PARENT, 'cc_user');
+    createACL('record', 'read', PARENT, 'cc_user');
+    createACL('record', 'write', PARENT, 'cc_user', '',
+        "answer = (current.sys_created_by == gs.getUserName() && current.state == 'Draft') || gs.hasRole('cc_approver');");
+    createACL('record', 'delete', PARENT, 'cc_finance');
+
+    // === Finance field-level ACLs ===
+    ['finance_received_date', 'finance_approver', 'finance_approval_date', 'form_effective_date'].forEach(function(f) {
+        createACL('field', 'write', PARENT + '.' + f, 'cc_finance');
+    });
+
+    // === LOB Master ===
+    createACL('record', 'read', LOB, 'cc_user');
+    createACL('record', 'create', LOB, 'cc_finance');
+    createACL('record', 'write', LOB, 'cc_finance');
+    createACL('record', 'delete', LOB, 'cc_finance');
+
+    // === Child tables ===
+    [ALLOC, HIER, TRANS].forEach(function(t) {
+        createACL('record', 'create', t, 'cc_user');
+        createACL('record', 'read', t, 'cc_user');
+        createACL('record', 'write', t, 'cc_user', '',
+            "answer = current.cost_center_action.state == 'Draft' || gs.hasRole('cc_approver');");
+        createACL('record', 'delete', t, 'cc_user', '',
+            "answer = current.cost_center_action.state == 'Draft';");
+    });
+
+    gs.info('Security setup complete.');
+})();]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 08:44:14</sys_created_on>
+        <sys_id>4915c0a58399cbd034bfc8a6feaad303</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ACL</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_script_fix_4915c0a58399cbd034bfc8a6feaad303</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 08:44:14</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>

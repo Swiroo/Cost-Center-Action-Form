@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 03:57:33</sys_created_on>
+        <sys_id>97830f198351cbd034bfc8a6feaad3e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy.x_1070075_cost_c_0.user</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_security_acl display_value="x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy">9b830f198351cbd034bfc8a6feaad312</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_97830f198351cbd034bfc8a6feaad3e3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 03:57:33</sys_updated_on>
+        <sys_user_role display_value="x_1070075_cost_c_0.user" name="x_1070075_cost_c_0.user">b6f07add839d8bd034bfc8a6feaad303</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</application>
+        <file_path/>
+        <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
+        <instance_name>dev251960</instance_name>
+        <name>sys_security_acl_role_97830f198351cbd034bfc8a6feaad3e3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-05 03:57:33</sys_created_on><sys_id>97830f198351cbd034bfc8a6feaad3e3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy.x_1070075_cost_c_0.user</sys_name><sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package><sys_policy/><sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope><sys_security_acl display_value="x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy">9b830f198351cbd034bfc8a6feaad312</sys_security_acl><sys_update_name>sys_security_acl_role_97830f198351cbd034bfc8a6feaad3e3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-05 03:57:33</sys_updated_on><sys_user_role display_value="x_1070075_cost_c_0.user" name="x_1070075_cost_c_0.user">b6f07add839d8bd034bfc8a6feaad303</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1734707010</payload_hash>
+        <record_name>x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy.x_1070075_cost_c_0.user</record_name>
+        <reverted_from/>
+        <source>72f03add839d8bd034bfc8a6feaad3ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 03:57:33</sys_created_on>
+        <sys_id>17830f198351cbd034bfc8a6feaad3f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e95eddb8c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 03:57:33</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>d3830f19ab51cbd060f95942700e93f7</update_guid>
+        <update_guid_history>d3830f19ab51cbd060f95942700e93f7:-1734707010</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy.x_1070075_cost_c_0.user">73058c7783ed8f9434bfc8a6feaad3a2</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 18:45:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>75e4b2f6b8c1490dab585c72d020a361</sys_id>
+        <sys_metadata>97830f198351cbd034bfc8a6feaad3e3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy.x_1070075_cost_c_0.user</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_parent display_value="">9b830f198351cbd034bfc8a6feaad312</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_scope_delete display_value="">b0c241b1a158494c8d465183532ece10</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_97830f198351cbd034bfc8a6feaad3e3</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_97830f198351cbd034bfc8a6feaad3e3">17830f198351cbd034bfc8a6feaad3f8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 18:45:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
