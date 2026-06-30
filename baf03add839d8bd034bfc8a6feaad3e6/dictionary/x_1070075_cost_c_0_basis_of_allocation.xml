@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="dbf8579d83fd0fd434bfc8a6feaad35e" label="Basis of Allocation" max_length="40" name="x_1070075_cost_c_0_basis_of_allocation" type="collection">
+        <element display="true" label="Name" max_length="40" name="name" type="string"/>
+        <element label="Checkbox" max_length="40" name="checkbox" type="boolean"/>
+        <element default="true" label="Active" max_length="255" name="active" type="boolean"/>
+        <element label="Free Form" max_length="40" name="free_form" type="boolean"/>
+    </element>
+</database>

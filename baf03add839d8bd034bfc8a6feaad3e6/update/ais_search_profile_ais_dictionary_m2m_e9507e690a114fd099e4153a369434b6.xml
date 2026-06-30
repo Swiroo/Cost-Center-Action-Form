@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE">
+        <dictionary display_value="default_stop_word_dictionary">9865058bc7031010d1cfd9795cc26037</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="cc-mgmt-workspace Search Profile">65507e699f114fd0a209e14bd82d91c4</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:12:07</sys_created_on>
+        <sys_id>e9507e690a114fd099e4153a369434b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>default_stop_word_dictionary.cc-mgmt-workspace Search Profile</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_e9507e690a114fd099e4153a369434b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:12:07</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+</record_update>

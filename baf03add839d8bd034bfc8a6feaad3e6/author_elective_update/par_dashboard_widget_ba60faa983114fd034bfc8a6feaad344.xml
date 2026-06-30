@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">7e60faa983114fd034bfc8a6feaad306</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"scoreSize":"md","headingPosition":"top","sparklineStyle":"area","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":true,"enableRealTimeUpdate":true,"showZero":true,"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Cost Center Action","sourceType":"table","tableOrViewName":"x_1070075_cost_c_0_cc_mgmt_cost_center_action","filterQuery":"","id":"tablex_1070075_cost_c_0_cc_mgmt_cost_center_action1780693946701","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"headerTitle":"Critical Tasks","showBorder":true,"bareBorder":false,"showDataPassthrough":false,"dataPassthrough":null,"metrics":[{"dataSource":"tablex_1070075_cost_c_0_cc_mgmt_cost_center_action1780693946701","id":"tablex_1070075_cost_c_0_cc_mgmt_cost_center_action17806939467011780693946708","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableDrilldown":true,"showMaximumRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":false,"period":"M","dateFormat":"default","hideMatrixAggregate":false,"newReporting":false,"filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>9</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:12:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ba60faa983114fd034bfc8a6feaad344</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>par_dashboard_widget_ba60faa983114fd034bfc8a6feaad344</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:12:27</sys_updated_on>
+        <visualization/>
+        <w>16</w>
+        <widget_props/>
+        <x>32</x>
+        <y>3</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</application>
+        <file_path/>
+        <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
+        <instance_name>dev251960</instance_name>
+        <name>par_dashboard_widget_ba60faa983114fd034bfc8a6feaad344</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">7e60faa983114fd034bfc8a6feaad306</canvas><component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component><component_props>{"scoreSize":"md","headingPosition":"top","sparklineStyle":"area","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":true,"enableRealTimeUpdate":true,"showZero":true,"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Cost Center Action","sourceType":"table","tableOrViewName":"x_1070075_cost_c_0_cc_mgmt_cost_center_action","filterQuery":"","id":"tablex_1070075_cost_c_0_cc_mgmt_cost_center_action1780693946701","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"headerTitle":"Critical Tasks","showBorder":true,"bareBorder":false,"showDataPassthrough":false,"dataPassthrough":null,"metrics":[{"dataSource":"tablex_1070075_cost_c_0_cc_mgmt_cost_center_action1780693946701","id":"tablex_1070075_cost_c_0_cc_mgmt_cost_center_action17806939467011780693946708","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableDrilldown":true,"showMaximumRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":false,"period":"M","dateFormat":"default","hideMatrixAggregate":false,"newReporting":false,"filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>9</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-05 21:12:27</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ba60faa983114fd034bfc8a6feaad344</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package><sys_policy/><sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope><sys_update_name>par_dashboard_widget_ba60faa983114fd034bfc8a6feaad344</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-05 21:12:27</sys_updated_on><visualization/><w>16</w><widget_props/><x>32</x><y>3</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1107811517</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>72f03add839d8bd034bfc8a6feaad3ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:12:27</sys_created_on>
+        <sys_id>f260faa983114fd034bfc8a6feaad354</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e99a155e80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:12:27</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>b260faa9f9114fd0e39ebffc16e2ab53</update_guid>
+        <update_guid_history>b260faa9f9114fd0e39ebffc16e2ab53:-1107811517</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">3ca7fae983514fd034bfc8a6feaad39e</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:43:59</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>125021461ad54f038c04d652738e7931</sys_id>
+        <sys_metadata>ba60faa983114fd034bfc8a6feaad344</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_scope_delete display_value="">b0c241b1a158494c8d465183532ece10</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_ba60faa983114fd034bfc8a6feaad344</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_ba60faa983114fd034bfc8a6feaad344">f260faa983114fd034bfc8a6feaad354</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:43:59</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

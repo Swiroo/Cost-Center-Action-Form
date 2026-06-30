@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Service Operations Workspace">4d69d0ed73c4301045216238edf6a7ea</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <interoperable>false</interoperable>
+        <name>Knowledge Article Template Selector Modal</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="My Cost Center Requests">3873f2a183514fd034bfc8a6feaad3b3</parent_macroponent>
+        <parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id>
+        <route_type>kb_template_selector_modal</route_type>
+        <screen_type display_value="Knowledge Article Template Selector Modal">9068fdfd532001105264ddeeff7b1282</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:25:44</sys_created_on>
+        <sys_id>d5733aa183514fd034bfc8a6feaad32b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge Article Template Selector Modal</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_ux_app_route_d5733aa183514fd034bfc8a6feaad32b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:25:44</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=d5733aa183514fd034bfc8a6feaad32b"/>
+</record_update>

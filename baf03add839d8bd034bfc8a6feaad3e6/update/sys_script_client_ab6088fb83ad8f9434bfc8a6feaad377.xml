@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>type_of_action</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Annual Update prefill (prototype)</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || !newValue) return;
+
+    if (newValue === 'annual_update') {
+        g_form.setValue('cost_center_number', 'Annual update selection will action this field');
+        g_form.setValue('cost_center_name', 'Annual update selection will action this field');
+        g_form.setValue('required_effective_date', '2027-01-01');
+        g_form.setValue('reason_for_action', '2027 Annual Update');
+        g_form.setValue('contact_person', '06826bf03710200044e0bfc8bcbe5d66', 'Geri Forness');
+    } else {
+        g_form.setValue('cost_center_number', '');
+        g_form.setValue('cost_center_name', '');
+        g_form.setValue('required_effective_date', '');
+        g_form.setValue('reason_for_action', '');
+        g_form.setValue('contact_person', '');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 18:27:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ab6088fb83ad8f9434bfc8a6feaad377</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Annual Update prefill (prototype)</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_script_client_ab6088fb83ad8f9434bfc8a6feaad377</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 22:25:10</sys_updated_on>
+        <table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

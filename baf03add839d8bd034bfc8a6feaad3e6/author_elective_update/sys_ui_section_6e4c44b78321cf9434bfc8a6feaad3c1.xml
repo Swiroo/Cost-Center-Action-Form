@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Workstation" section_id="6e4c44b78321cf9434bfc8a6feaad3c1" sys_domain="global" table="x_1070075_cost_c_0_cc_mgmt_cost_center_action" version="3" view="workspace-cost-center-management-workspace-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>staff_workstations</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+            <sys_id>aa4c44b78321cf9434bfc8a6feaad3d8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>director_workstations</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+            <sys_id>2a4c44b78321cf9434bfc8a6feaad3d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+            <sys_id>264c44b78321cf9434bfc8a6feaad3f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>supervisor_workstations</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+            <sys_id>a24c44b78321cf9434bfc8a6feaad3f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>avp_workstations</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+            <sys_id>224c44b78321cf9434bfc8a6feaad3f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Workstation</caption>
+            <header>false</header>
+            <name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6e4c44b78321cf9434bfc8a6feaad3c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_section_6e4c44b78321cf9434bfc8a6feaad3c1</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace Cost Center Management Workspace 0" name="workspace-cost-center-management-workspace-0">ed507e6936114fd0967eff6b05c076ac</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</application>
+        <file_path/>
+        <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
+        <instance_name>dev251960</instance_name>
+        <name>sys_ui_section_6e4c44b78321cf9434bfc8a6feaad3c1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Workstation" section_id="6e4c44b78321cf9434bfc8a6feaad3c1" sys_domain="global" table="x_1070075_cost_c_0_cc_mgmt_cost_center_action" version="3" view="workspace-cost-center-management-workspace-0"><sys_ui_element action="INSERT_OR_UPDATE"><element>staff_workstations</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:17:23</sys_created_on><sys_id>aa4c44b78321cf9434bfc8a6feaad3d8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:17:23</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>director_workstations</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:17:23</sys_created_on><sys_id>2a4c44b78321cf9434bfc8a6feaad3d9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:17:23</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:17:23</sys_created_on><sys_id>264c44b78321cf9434bfc8a6feaad3f3</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:17:23</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>supervisor_workstations</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:17:23</sys_created_on><sys_id>a24c44b78321cf9434bfc8a6feaad3f4</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:17:23</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>avp_workstations</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:17:23</sys_created_on><sys_id>224c44b78321cf9434bfc8a6feaad3f5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Workstation" display_value="Workstation" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">6e4c44b78321cf9434bfc8a6feaad3c1</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:17:23</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Workstation</caption><header>false</header><name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:17:23</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6e4c44b78321cf9434bfc8a6feaad3c1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</sys_name><sys_overrides/><sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package><sys_policy/><sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope><sys_update_name>sys_ui_section_6e4c44b78321cf9434bfc8a6feaad3c1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:17:23</sys_updated_on><sys_user/><title>false</title><view display_value="Workspace Cost Center Management Workspace 0" name="workspace-cost-center-management-workspace-0">ed507e6936114fd0967eff6b05c076ac</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1742243064</payload_hash>
+        <record_name>Cost Center Action</record_name>
+        <reverted_from/>
+        <source>72f03add839d8bd034bfc8a6feaad3ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:17:23</sys_created_on>
+        <sys_id>ee4c44b78321cf9434bfc8a6feaad3f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19efb10d1450000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:17:23</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>a24c44b7f021cf94db0093384d9b46f8</update_guid>
+        <update_guid_history>a24c44b7f021cf94db0093384d9b46f8:-1742243064</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:29:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>ab6183ce3cd84607bd71164fa979a651</sys_id>
+        <sys_metadata>6e4c44b78321cf9434bfc8a6feaad3c1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workstation</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_parent display_value="Cost Center Action">08fa76558311cbd034bfc8a6feaad340</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_scope_delete display_value="">b0c241b1a158494c8d465183532ece10</sys_scope_delete>
+        <sys_update_name>sys_ui_section_6e4c44b78321cf9434bfc8a6feaad3c1</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_6e4c44b78321cf9434bfc8a6feaad3c1">ee4c44b78321cf9434bfc8a6feaad3f8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:29:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

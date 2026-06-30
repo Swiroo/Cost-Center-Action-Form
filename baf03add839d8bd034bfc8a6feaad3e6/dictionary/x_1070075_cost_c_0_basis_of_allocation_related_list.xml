@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e45c1b9583314fd434bfc8a6feaad3f4" label="Basis of Allocation Related List" max_length="40" name="x_1070075_cost_c_0_basis_of_allocation_related_list" type="collection">
+        <element label="Basis of Allocation" max_length="32" name="basis_of_allocation" reference="x_1070075_cost_c_0_basis_of_allocation" type="reference"/>
+        <element label="Cost Center Action" max_length="32" name="cost_center_action" reference="x_1070075_cost_c_0_cc_mgmt_cost_center_action" type="reference"/>
+        <index name="index">
+            <element name="basis_of_allocation"/>
+        </index>
+        <index name="index2">
+            <element name="cost_center_action"/>
+        </index>
+    </element>
+</database>

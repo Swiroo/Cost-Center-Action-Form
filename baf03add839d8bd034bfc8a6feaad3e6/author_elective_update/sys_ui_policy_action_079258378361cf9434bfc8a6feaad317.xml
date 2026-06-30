@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>describe_where_this_cost_center_s_ftes_contract_employees_and_other_expenses_are</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:45:24</sys_created_on>
+        <sys_id>079258378361cf9434bfc8a6feaad317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>describe_where_this_cost_center_s_ftes_contract_employees_and_other_expenses_are</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_ui_policy_action_079258378361cf9434bfc8a6feaad317</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:45:24</sys_updated_on>
+        <table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table>
+        <ui_policy display_value="Show Deletions section when Type=Deletion">f7a9ff1d8319cbd034bfc8a6feaad388</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=079258378361cf9434bfc8a6feaad317"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</application>
+        <file_path/>
+        <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
+        <instance_name>dev251960</instance_name>
+        <name>sys_ui_policy_action_079258378361cf9434bfc8a6feaad317</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>describe_where_this_cost_center_s_ftes_contract_employees_and_other_expenses_are</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-24 19:45:24</sys_created_on><sys_id>079258378361cf9434bfc8a6feaad317</sys_id><sys_mod_count>0</sys_mod_count><sys_name>describe_where_this_cost_center_s_ftes_contract_employees_and_other_expenses_are</sys_name><sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package><sys_policy/><sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope><sys_update_name>sys_ui_policy_action_079258378361cf9434bfc8a6feaad317</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-24 19:45:24</sys_updated_on><table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table><ui_policy display_value="Show Deletions section when Type=Deletion">f7a9ff1d8319cbd034bfc8a6feaad388</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=079258378361cf9434bfc8a6feaad317"/></record_update>]]></payload>
+        <payload_hash>1278681828</payload_hash>
+        <record_name>describe_where_this_cost_center_s_ftes_contract_employees_and_other_expenses_are</record_name>
+        <reverted_from/>
+        <source>72f03add839d8bd034bfc8a6feaad3ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:45:25</sys_created_on>
+        <sys_id>49b298378361cf9434bfc8a6feaad3a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19efb2a78bd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:45:25</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>09b29837ed61cf94c45e11138985cfa8</update_guid>
+        <update_guid_history>09b29837ed61cf94c45e11138985cfa8:1278681828</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:49:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>0f72a1ff02514bfc98f90849f994d6d1</sys_id>
+        <sys_metadata>079258378361cf9434bfc8a6feaad317</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>describe_where_this_cost_center_s_ftes_contract_employees_and_other_expenses_are</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_parent display_value="Show Deletions section when Type=Deletion">f7a9ff1d8319cbd034bfc8a6feaad388</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_scope_delete display_value="">b0c241b1a158494c8d465183532ece10</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_079258378361cf9434bfc8a6feaad317</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_079258378361cf9434bfc8a6feaad317">49b298378361cf9434bfc8a6feaad3a9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:49:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

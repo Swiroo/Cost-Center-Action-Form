@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1070075_cost_c_0_cc_mgmt_lob_allocation" version="2" view="workspace-cost-center-management-workspace-0">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_on</element>
+            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_lob_allocation" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_lob_allocation" parent="NULL" relationship="NULL" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">8e607aa983114fd034bfc8a6feaad300</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:24</sys_created_on>
+            <sys_id>8e607aa983114fd034bfc8a6feaad301</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_by</element>
+            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_lob_allocation" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_lob_allocation" parent="NULL" relationship="NULL" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">8e607aa983114fd034bfc8a6feaad300</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:24</sys_created_on>
+            <sys_id>06607aa983114fd034bfc8a6feaad302</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_lob_allocation" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_lob_allocation" parent="NULL" relationship="NULL" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">8e607aa983114fd034bfc8a6feaad300</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:24</sys_created_on>
+            <sys_id>8a607aa983114fd034bfc8a6feaad302</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_lob_allocation" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_lob_allocation" parent="NULL" relationship="NULL" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">8e607aa983114fd034bfc8a6feaad300</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:24</sys_created_on>
+            <sys_id>02607aa983114fd034bfc8a6feaad303</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_mod_count</element>
+            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_lob_allocation" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_lob_allocation" parent="NULL" relationship="NULL" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">8e607aa983114fd034bfc8a6feaad300</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:24</sys_created_on>
+            <sys_id>86607aa983114fd034bfc8a6feaad303</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1070075_cost_c_0_cc_mgmt_lob_allocation</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8e607aa983114fd034bfc8a6feaad300</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1070075_cost_c_0_cc_mgmt_lob_allocation</sys_name>
+            <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_list_x_1070075_cost_c_0_cc_mgmt_lob_allocation_workspace-cost-center-management-workspace-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:24</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Cost Center Management Workspace 0" name="workspace-cost-center-management-workspace-0">ed507e6936114fd0967eff6b05c076ac</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_dictionary">
+    <ais_dictionary action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <auto_refresh>24</auto_refresh>
+        <blocked_field/>
+        <case_sensitive>false</case_sensitive>
+        <data_source>x_1070075_cost_c_0_cc_mgmt_transfer_expense,x_1070075_cost_c_0_cc_mgmt_lob_allocation,x_1070075_cost_c_0_cc_mgmt_reporting_hierarchy,x_1070075_cost_c_0_cc_mgmt_cost_center_action,x_1070075_cost_c_0_cc_mgmt_lob</data_source>
+        <derived>true</derived>
+        <field/>
+        <label>cc-mgmt-workspace Search Profile Default Spell Check Dictionary</label>
+        <last_derived/>
+        <locale>en</locale>
+        <name>x_1070075_cost_c_0_cc_mgmt_workspace_search_profile_default_spell_check_dictionary</name>
+        <publish_id/>
+        <punctuation_sensitive>false</punctuation_sensitive>
+        <state>DRAFT</state>
+        <sys_class_name>ais_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 21:12:15</sys_created_on>
+        <sys_id>375036a983114fd034bfc8a6feaad306</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>x_1070075_cost_c_0_cc_mgmt_workspace_search_profile_default_spell_check_dictionary</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>ais_dictionary_375036a983114fd034bfc8a6feaad306</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 21:12:17</sys_updated_on>
+        <type>SPELLCHECK</type>
+    </ais_dictionary>
+</record_update>

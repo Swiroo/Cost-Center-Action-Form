@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>no_of_telephone_lines</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 08:18:18</sys_created_on>
+        <sys_id>332f3b598359cbd034bfc8a6feaad346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>no_of_telephone_lines</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_update_name>sys_ui_policy_action_332f3b598359cbd034bfc8a6feaad346</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 08:18:18</sys_updated_on>
+        <table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table>
+        <ui_policy display_value="Lock form when not in Draft state">dcbdbf558359cbd034bfc8a6feaad3e6</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=332f3b598359cbd034bfc8a6feaad346"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</application>
+        <file_path/>
+        <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
+        <instance_name>dev251960</instance_name>
+        <name>sys_ui_policy_action_332f3b598359cbd034bfc8a6feaad346</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>no_of_telephone_lines</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-05 08:18:18</sys_created_on><sys_id>332f3b598359cbd034bfc8a6feaad346</sys_id><sys_mod_count>0</sys_mod_count><sys_name>no_of_telephone_lines</sys_name><sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package><sys_policy/><sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope><sys_update_name>sys_ui_policy_action_332f3b598359cbd034bfc8a6feaad346</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-05 08:18:18</sys_updated_on><table>x_1070075_cost_c_0_cc_mgmt_cost_center_action</table><ui_policy display_value="Lock form when not in Draft state">dcbdbf558359cbd034bfc8a6feaad3e6</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=332f3b598359cbd034bfc8a6feaad346"/></record_update>]]></payload>
+        <payload_hash>768000579</payload_hash>
+        <record_name>no_of_telephone_lines</record_name>
+        <reverted_from/>
+        <source>72f03add839d8bd034bfc8a6feaad3ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-05 08:18:18</sys_created_on>
+        <sys_id>e63f7b598359cbd034bfc8a6feaad371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e96dc91c10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-05 08:18:18</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>a63f7b59e659cbd021730782e238fd70</update_guid>
+        <update_guid_history>a63f7b59e659cbd021730782e238fd70:768000579</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 19:00:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>102ba9f749604000858c8a1cbd2d3290</sys_id>
+        <sys_metadata>332f3b598359cbd034bfc8a6feaad346</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>no_of_telephone_lines</sys_name>
+        <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+        <sys_scope_delete display_value="">b0c241b1a158494c8d465183532ece10</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_332f3b598359cbd034bfc8a6feaad346</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_332f3b598359cbd034bfc8a6feaad346">e63f7b598359cbd034bfc8a6feaad371</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:00:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

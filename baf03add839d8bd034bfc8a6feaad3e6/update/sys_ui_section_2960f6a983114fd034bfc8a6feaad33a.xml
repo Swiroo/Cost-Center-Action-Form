@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Cost Center Details" section_id="2960f6a983114fd034bfc8a6feaad33a" sys_domain="global" table="x_1070075_cost_c_0_cc_mgmt_cost_center_action" version="3" view="workspace-cost-center-management-workspace-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cost_center_number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:22</sys_created_on>
+            <sys_id>e560f6a983114fd034bfc8a6feaad34c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Cost Center Details" display_value="Cost Center Details" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">2960f6a983114fd034bfc8a6feaad33a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contact_person</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:22</sys_created_on>
+            <sys_id>e960f6a983114fd034bfc8a6feaad34a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Cost Center Details" display_value="Cost Center Details" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">2960f6a983114fd034bfc8a6feaad33a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:22</sys_created_on>
+            <sys_id>e160f6a983114fd034bfc8a6feaad34e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Cost Center Details" display_value="Cost Center Details" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">2960f6a983114fd034bfc8a6feaad33a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:22</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cost_center_name</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:22</sys_created_on>
+            <sys_id>6560f6a983114fd034bfc8a6feaad34d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Cost Center Details" display_value="Cost Center Details" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">2960f6a983114fd034bfc8a6feaad33a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>required_effective_date</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:22</sys_created_on>
+            <sys_id>6960f6a983114fd034bfc8a6feaad34b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Cost Center Details" display_value="Cost Center Details" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" sys_domain="global" view="ed507e6936114fd0967eff6b05c076ac">2960f6a983114fd034bfc8a6feaad33a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Cost Center Details</caption>
+            <header>false</header>
+            <name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-05 21:12:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2960f6a983114fd034bfc8a6feaad33a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1070075_cost_c_0_cc_mgmt_cost_center_action</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_section_2960f6a983114fd034bfc8a6feaad33a</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-05 21:12:22</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace Cost Center Management Workspace 0" name="workspace-cost-center-management-workspace-0">ed507e6936114fd0967eff6b05c076ac</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
