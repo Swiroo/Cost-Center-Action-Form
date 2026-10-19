@@ -6,7 +6,7 @@
         <name>List New Problem task</name>
         <parent_macroponent display_value="My Cost Center Requests">3873f2a183514fd034bfc8a6feaad3b3</parent_macroponent>
         <source_component/>
-        <source_da display_value="sow_list_new_problem_task">08b9e0520b7230106237818393673a89</source_da>
+        <source_da display_value="">08b9e0520b7230106237818393673a89</source_da>
         <source_element_id>list</source_element_id>
         <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
         <sys_created_by>admin</sys_created_by>

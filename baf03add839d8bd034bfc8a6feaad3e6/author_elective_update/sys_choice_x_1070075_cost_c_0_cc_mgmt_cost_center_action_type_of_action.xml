@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-06-05 03:23:03</sys_created_on>
+            <sys_id>45bb5c55c3401310a81498ec05013133</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>type_of_action</sys_name>
             <sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-06-05 03:23:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>b7cb94d5c3401310a81498ec0501314c</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-06-23 23:07:10</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-06-05 03:23:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>7fcb94d5c3401310a81498ec0501314d</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-06-23 23:07:10</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-06-05 03:23:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>37cb94d5c3401310a81498ec0501314f</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-06-23 23:07:10</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-06-23 23:07:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>fbcb94d5c3401310a81498ec05013150</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-06-23 23:07:10</sys_updated_on>

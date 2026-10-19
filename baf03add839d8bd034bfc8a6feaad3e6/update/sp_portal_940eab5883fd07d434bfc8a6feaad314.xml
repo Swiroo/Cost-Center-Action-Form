@@ -45,7 +45,6 @@
         <title>Cost Center Allocation Embed Portal</title>
         <ts_index_group/>
         <url_suffix>cc_alloc</url_suffix>
-        <user_registration_config/>
     </sp_portal>
     <sys_translated_text action="delete_multiple" query="documentkey=940eab5883fd07d434bfc8a6feaad314"/>
 </record_update>

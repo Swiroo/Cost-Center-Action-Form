@@ -6,7 +6,7 @@
         <name>Create task interceptor</name>
         <parent_macroponent display_value="My Cost Center Requests">3873f2a183514fd034bfc8a6feaad3b3</parent_macroponent>
         <source_component/>
-        <source_da display_value="create-new-uxf">182be8d743a23110c09078a39fb8f2fb</source_da>
+        <source_da display_value="">182be8d743a23110c09078a39fb8f2fb</source_da>
         <source_element_id>list</source_element_id>
         <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
         <sys_created_by>admin</sys_created_by>

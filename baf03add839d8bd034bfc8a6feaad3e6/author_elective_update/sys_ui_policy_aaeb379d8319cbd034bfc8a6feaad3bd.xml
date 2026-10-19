@@ -51,6 +51,7 @@
         <file_path/>
         <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
         <instance_name>dev251960</instance_name>
+        <merge_base/>
         <name>sys_ui_policy_aaeb379d8319cbd034bfc8a6feaad3bd</name>
         <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="x_1070075_cost_c_0_cc_mgmt_cost_center_action"&gt;basis_of_allocation=direct^EQ&lt;item display_value="Direct" endquery="false" field="basis_of_allocation" goto="false" newquery="false" operator="=" or="false" value="direct"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;true&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
     g_form.hideFieldMsg('basis_of_allocation', true);

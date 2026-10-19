@@ -6,7 +6,7 @@
         <name>Open Change Page</name>
         <parent_macroponent display_value="My Cost Center Requests">3873f2a183514fd034bfc8a6feaad3b3</parent_macroponent>
         <source_component/>
-        <source_da display_value="create-new-uxf">d3d7554723b17010785ddc1756bf6523</source_da>
+        <source_da display_value="">d3d7554723b17010785ddc1756bf6523</source_da>
         <source_element_id>list</source_element_id>
         <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
         <sys_created_by>admin</sys_created_by>

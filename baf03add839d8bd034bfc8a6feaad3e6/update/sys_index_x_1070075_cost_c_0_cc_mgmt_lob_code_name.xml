@@ -2,7 +2,9 @@
     <sys_index action="INSERT_OR_UPDATE">
         <access_method>btree</access_method>
         <col_name_string>code,name</col_name_string>
-        <index_col_name>7814b29583dd8bd034bfc8a6feaad3d1,3f44fa9583dd8bd034bfc8a6feaad30c</index_col_name>
+        <index_col_name>09bb5c55c3401310a81498ec050131bd,8dbb5c55c3401310a81498ec050131b8<sys_dictionary element="code" name="x_1070075_cost_c_0_cc_mgmt_lob">09bb5c55c3401310a81498ec050131bd</sys_dictionary>
+            <sys_dictionary element="name" name="x_1070075_cost_c_0_cc_mgmt_lob">8dbb5c55c3401310a81498ec050131b8</sys_dictionary>
+        </index_col_name>
         <logical_table_name>x_1070075_cost_c_0_cc_mgmt_lob</logical_table_name>
         <sys_class_name>sys_index</sys_class_name>
         <sys_created_by>system</sys_created_by>

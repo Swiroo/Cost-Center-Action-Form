@@ -3975,6 +3975,7 @@
         }
     ]
 }</internal_event_mappings>
+        <keyboard_shortcuts/>
         <layout>{
     "default": {
         "children": null,
@@ -4160,6 +4161,7 @@
         "valueType": "string"
     }
 ]</props>
+        <required_sys_props/>
         <required_translations>[ {
   "message" : "Activity",
   "code" : "",

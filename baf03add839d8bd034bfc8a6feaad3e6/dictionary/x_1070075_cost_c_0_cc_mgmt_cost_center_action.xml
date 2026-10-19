@@ -1,69 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="08fa76558311cbd034bfc8a6feaad340" label="Cost Center Action" max_length="40" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" text_index="true" type="collection">
-        <element label="Square Footage" max_length="40" name="square_footage" read_only="true" type="integer"/>
-        <element label="Contact Person" mandatory="true" max_length="32" name="contact_person" reference="sys_user" type="reference"/>
-        <element label="COC Supporting Details" max_length="40" name="coc_supporting_details" type="string"/>
-        <element label="Finance Received Date" max_length="40" name="finance_received_date" type="glide_date"/>
-        <element label="Finance Approval Date" max_length="40" name="finance_approval_date" type="glide_date"/>
+        <element label="Square Footage" max_length="40" name="square_footage" read_only="true" read_only_option="instance_configured" type="integer"/>
+        <element label="Required Effective Date" mandatory="true" max_length="255" name="required_effective_date" type="glide_date"/>
+        <element label="Staff Workstations" mandatory="true" max_length="40" name="staff_workstations" type="integer"/>
         <element label="COC" max_length="40" name="coc_designation" type="boolean"/>
+        <element label="Director Workstations" mandatory="true" max_length="40" name="director_workstations" type="integer"/>
+        <element label="Finance Approval Date" max_length="40" name="finance_approval_date" type="glide_date"/>
+        <element label="AVP+ Workstations" mandatory="true" max_length="40" name="avp_workstations" type="integer"/>
+        <element choice="3" label="Basis of Allocation" mandatory="true" max_length="40" name="basis_of_allocation" read_only="true" read_only_option="instance_configured" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Revenue/Direct" sequence="3" value="revenue_direct"/>
+                <element inactive_on_update="false" label="Direct" sequence="6" value="direct"/>
+                <element inactive_on_update="false" label="Revenue" sequence="2" value="revenue"/>
+                <element inactive_on_update="false" label="Claims Count/Direct" sequence="5" value="claims_count_direct"/>
+                <element inactive_on_update="false" label="Membership/Direct" sequence="1" value="membership_direct"/>
+                <element inactive_on_update="false" label="Membership" sequence="0" value="membership"/>
+                <element inactive_on_update="false" label="Claims Count" sequence="4" value="claims_count"/>
+            </choice>
+        </element>
+        <element label="Form Effective Date" max_length="40" name="form_effective_date" type="string"/>
+        <element label="Transferred From Amount" max_length="40" name="transferred_from_amount" type="currency"/>
+        <element label="Finance Approver" max_length="32" name="finance_approver" reference="sys_user" type="reference"/>
+        <element label="Deletion Sq Footage" max_length="40" name="deletion_sq_footage" type="integer"/>
+        <element attributes="edge_encryption_enabled=false,spell_check=true" label="Describe what the STAFF in this cost center does" max_length="4000" name="staff_description" type="string"/>
+        <element label="COC Percent of Time" max_length="40" name="coc_percent_of_time" type="integer"/>
         <element label="Supervisor/Manager Workstations" mandatory="true" max_length="255" name="supervisor_workstations" type="integer"/>
+        <element label="Transferred To CC" max_length="10" name="transferred_to_cc" type="string"/>
+        <element label="Officer Approval Date" max_length="40" name="officer_approval_date" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Cost Center Number" mandatory="true" max_length="10" name="cost_center_number" type="string"/>
+        <element label="Department Name" mandatory="true" max_length="100" name="department_name" type="string"/>
+        <element label="Reason for Action" mandatory="true" max_length="255" name="reason_for_action" type="string"/>
+        <element label="Officer (AVP+)" mandatory="true" max_length="32" name="officer_avp" reference="sys_user" type="reference"/>
+        <element label="Supervisor" mandatory="true" max_length="32" name="supervisor" reference="sys_user" type="reference"/>
+        <element label="Deletion Tel Lines" max_length="40" name="deletion_tel_lines" type="integer"/>
+        <element label="COC Supporting Details" max_length="40" name="coc_supporting_details" type="string"/>
         <element label="Supervisor Title" max_length="60" name="supervisor_title" type="string"/>
+        <element label="Transfer Explanation" max_length="4000" name="transfer_explanation" type="string"/>
+        <element label="Finance Received Date" max_length="40" name="finance_received_date" type="glide_date"/>
         <element choice="3" label="Type of Action" mandatory="true" max_length="40" name="type_of_action" type="choice">
             <choice>
+                <element inactive_on_update="false" label="Deletion" sequence="2" value="deletion"/>
                 <element inactive_on_update="false" label="Update" sequence="1" value="update"/>
                 <element inactive_on_update="false" label="Addition" sequence="0" value="addition"/>
-                <element inactive_on_update="false" label="Deletion" sequence="2" value="deletion"/>
                 <element inactive_on_update="false" label="Annual Update" sequence="3" value="annual_update"/>
             </choice>
         </element>
-        <element label="AVP+ Workstations" mandatory="true" max_length="40" name="avp_workstations" type="integer"/>
-        <element label="Officer Approval Date" max_length="40" name="officer_approval_date" type="string"/>
-        <element label="Cost Center Number" mandatory="true" max_length="10" name="cost_center_number" type="string"/>
-        <element label="Cost Center Name" mandatory="true" max_length="100" name="cost_center_name" type="string"/>
-        <element label="Form Effective Date" max_length="40" name="form_effective_date" type="string"/>
-        <element label="Finance Approver" max_length="32" name="finance_approver" reference="sys_user" type="reference"/>
-        <element label="Reason for Action" mandatory="true" max_length="255" name="reason_for_action" type="string"/>
-        <element label="Tracking Number" max_length="40" name="tracking_number" type="string"/>
-        <element label="Required Effective Date" mandatory="true" max_length="255" name="required_effective_date" type="glide_date"/>
-        <element attributes="edge_encryption_enabled=false,spell_check=true" label="Describe what the STAFF in this cost center does" max_length="4000" name="staff_description" type="string"/>
-        <element label="Supervisor" mandatory="true" max_length="32" name="supervisor" reference="sys_user" type="reference"/>
-        <element label="Transferred From CC" max_length="10" name="transferred_from_cc" type="string"/>
-        <element label="Director Workstations" mandatory="true" max_length="40" name="director_workstations" type="integer"/>
-        <element label="Transferred To CC" max_length="10" name="transferred_to_cc" type="string"/>
-        <element label="Transfer Explanation" max_length="4000" name="transfer_explanation" type="string"/>
         <element label="Supervisor Approval Date" max_length="40" name="supervisor_approval_date" type="glide_date"/>
-        <element choice="3" label="Basis of Allocation" mandatory="true" max_length="40" name="basis_of_allocation" read_only="true" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Direct" sequence="6" value="direct"/>
-                <element inactive_on_update="false" label="Membership" sequence="0" value="membership"/>
-                <element inactive_on_update="false" label="Claims Count" sequence="4" value="claims_count"/>
-                <element inactive_on_update="false" label="Revenue" sequence="2" value="revenue"/>
-                <element inactive_on_update="false" label="Revenue/Direct" sequence="3" value="revenue_direct"/>
-                <element inactive_on_update="false" label="Membership/Direct" sequence="1" value="membership_direct"/>
-                <element inactive_on_update="false" label="Claims Count/Direct" sequence="5" value="claims_count_direct"/>
-            </choice>
-        </element>
-        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
-        <element label="Department Name" mandatory="true" max_length="100" name="department_name" type="string"/>
+        <element label="Contact Person" mandatory="true" max_length="32" name="contact_person" reference="sys_user" type="reference"/>
+        <element label="Cost Center Name" mandatory="true" max_length="100" name="cost_center_name" type="string"/>
         <element label="No. of Telephone Lines" mandatory="true" max_length="40" name="no_of_telephone_lines" type="integer"/>
-        <element label="Transferred From Amount" max_length="40" name="transferred_from_amount" type="currency"/>
-        <element label="Deletion Sq Footage" max_length="40" name="deletion_sq_footage" type="integer"/>
-        <element label="Officer (AVP+)" mandatory="true" max_length="32" name="officer_avp" reference="sys_user" type="reference"/>
+        <element label="Tracking Number" max_length="40" name="tracking_number" type="string"/>
         <element choice="3" label="State" max_length="40" name="state" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Pending Officer" sequence="400" value="pending_officer"/>
-                <element inactive_on_update="false" label="Submitted" sequence="200" value="submitted"/>
-                <element inactive_on_update="false" label="Draft" sequence="100" value="draft"/>
-                <element inactive_on_update="false" label="Approved" sequence="600" value="approved"/>
-                <element inactive_on_update="false" label="Sent Back for Revision" sequence="150" value="sent_back_for_revision"/>
                 <element inactive_on_update="false" label="Rejected" sequence="700" value="rejected"/>
-                <element inactive_on_update="false" label="Pending Finance" sequence="500" value="pending_finance"/>
                 <element inactive_on_update="false" label="Pending Supervisor" sequence="300" value="pending_supervisor"/>
+                <element inactive_on_update="false" label="Submitted" sequence="200" value="submitted"/>
+                <element inactive_on_update="false" label="Approved" sequence="600" value="approved"/>
+                <element inactive_on_update="false" label="Pending Finance" sequence="500" value="pending_finance"/>
+                <element inactive_on_update="false" label="Sent Back for Revision" sequence="150" value="sent_back_for_revision"/>
+                <element inactive_on_update="false" label="Draft" sequence="100" value="draft"/>
+                <element inactive_on_update="false" label="Pending Officer" sequence="400" value="pending_officer"/>
             </choice>
         </element>
-        <element label="Staff Workstations" mandatory="true" max_length="40" name="staff_workstations" type="integer"/>
-        <element label="COC Percent of Time" max_length="40" name="coc_percent_of_time" type="integer"/>
-        <element label="Deletion Tel Lines" max_length="40" name="deletion_tel_lines" type="integer"/>
+        <element label="Transferred From CC" max_length="10" name="transferred_from_cc" type="string"/>
         <index name="index">
             <element name="contact_person"/>
         </index>

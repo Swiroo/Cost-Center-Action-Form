@@ -3,7 +3,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>cost_center_number</element>
-            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_cost_center_action" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" parent="NULL" relationship="NULL" sys_domain="global" view="ad418062482132108bb2a3a8cef79779">65d11461831dcbd034bfc8a6feaad32c</list_id>
+            <list_id display_value="x_1070075_cost_c_0_cc_mgmt_cost_center_action" element="NULL" name="x_1070075_cost_c_0_cc_mgmt_cost_center_action" parent="NULL" relationship="NULL" sys_domain="global" view="1391d1703d23031074a2476226988e50">65d11461831dcbd034bfc8a6feaad32c</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
@@ -40,7 +40,7 @@
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-06-05 09:39:36</sys_updated_on>
             <sys_user/>
-            <view display_value="Reference List" name="sys_ref_list">ad418062482132108bb2a3a8cef79779</view>
+            <view display_value="Reference List" name="sys_ref_list">1391d1703d23031074a2476226988e50</view>
             <view_name/>
         </sys_ui_list>
     </sys_ui_list>

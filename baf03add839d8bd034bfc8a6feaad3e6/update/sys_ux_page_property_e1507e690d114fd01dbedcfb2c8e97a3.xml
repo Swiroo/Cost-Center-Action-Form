@@ -3,6 +3,7 @@
         <choices/>
         <description>L1 Configuration	</description>
         <name>chrome_toolbar</name>
+        <order/>
         <page display_value="Cost Center Management Workspace">69507e6925114fd0d38afeb829a571c4</page>
         <required_translations>[ {
   "message" : "Analytics Center",

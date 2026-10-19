@@ -27,6 +27,7 @@
         <file_path/>
         <instance_id>dc2c83b1db514a10ebdd2a5913961971</instance_id>
         <instance_name>dev251960</instance_name>
+        <merge_base/>
         <name>sp_column_5124992f83d90f1434bfc8a6feaad34e</name>
         <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column"><sp_column action="INSERT_OR_UPDATE"><class_name/><order>2</order><semantic_tag/><size>1</size><size_lg/><size_sm/><size_xs/><sp_row display_value="1">f414192f83d90f1434bfc8a6feaad378</sp_row><sys_class_name>sp_column</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-11 19:37:09</sys_created_on><sys_id>5124992f83d90f1434bfc8a6feaad34e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>2</sys_name><sys_package display_value="Cost Center Management" source="x_1070075_cost_c_0">baf03add839d8bd034bfc8a6feaad3e6</sys_package><sys_policy/><sys_scope display_value="Cost Center Management">baf03add839d8bd034bfc8a6feaad3e6</sys_scope><sys_update_name>sp_column_5124992f83d90f1434bfc8a6feaad34e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-11 19:37:09</sys_updated_on></sp_column></record_update>]]></payload>
         <payload_hash>-1114493383</payload_hash>
@@ -47,7 +48,7 @@
         <update_guid_history>5524992fbcd90f1435d8991f0f60b650:-1114493383</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="2">4a245d2f83d90f1434bfc8a6feaad300</sys_audit_delete>
+        <sys_audit_delete display_value="">4a245d2f83d90f1434bfc8a6feaad300</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-11 19:37:12</sys_created_on>

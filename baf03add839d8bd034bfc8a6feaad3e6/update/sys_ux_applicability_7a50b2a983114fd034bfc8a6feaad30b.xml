@@ -5,7 +5,12 @@
         <description/>
         <name>Audience for app cc-mgmt-workspace</name>
         <role_names/>
-        <roles>7af03add839d8bd034bfc8a6feaad3f7,bda440658399cbd034bfc8a6feaad37c,ace4c8658399cbd034bfc8a6feaad3e6,1d84cc258399cbd034bfc8a6feaad34d,b6f07add839d8bd034bfc8a6feaad303</roles>
+        <roles>7af03add839d8bd034bfc8a6feaad3f7,bda440658399cbd034bfc8a6feaad37c,ace4c8658399cbd034bfc8a6feaad3e6,1d84cc258399cbd034bfc8a6feaad34d,b6f07add839d8bd034bfc8a6feaad303<sys_user_role name="x_1070075_cost_c_0.admin">7af03add839d8bd034bfc8a6feaad3f7</sys_user_role>
+            <sys_user_role name="x_1070075_cost_c_0.cc_approver">bda440658399cbd034bfc8a6feaad37c</sys_user_role>
+            <sys_user_role name="x_1070075_cost_c_0.cc_finance">ace4c8658399cbd034bfc8a6feaad3e6</sys_user_role>
+            <sys_user_role name="x_1070075_cost_c_0.cc_user">1d84cc258399cbd034bfc8a6feaad34d</sys_user_role>
+            <sys_user_role name="x_1070075_cost_c_0.user">b6f07add839d8bd034bfc8a6feaad303</sys_user_role>
+        </roles>
         <sys_class_name>sys_ux_applicability</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-05 21:12:11</sys_created_on>

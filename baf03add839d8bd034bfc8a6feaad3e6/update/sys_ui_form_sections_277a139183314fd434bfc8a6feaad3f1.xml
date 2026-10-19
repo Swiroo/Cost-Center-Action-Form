@@ -14,6 +14,20 @@
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-06-30 02:09:12</sys_updated_on>
         </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-19 08:37:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>06cbdc95c3401310a81498ec050131be</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1070075_cost_c_0_basis_of_allocation" name="x_1070075_cost_c_0_basis_of_allocation" sys_domain="global" view="Default view">277a139183314fd434bfc8a6feaad3f1</sys_ui_form>
+            <sys_ui_section caption="Basis of Allocation" display_value="Basis of Allocation" name="x_1070075_cost_c_0_basis_of_allocation" sys_domain="global" view="Default view">9e4a5b5183314fd434bfc8a6feaad336</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-19 08:37:14</sys_updated_on>
+        </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1070075_cost_c_0_basis_of_allocation</name>
             <roles/>
